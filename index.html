@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Roberta - Estudante de Psicologia</title>
+
+  <!-- Fonte -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <nav class="nav-content">
+
+    <div class="profile-mini">
+      <img src="images/perfil-mini.jpg" alt="Foto de perfil">
+    </div>
+
+    <a href="redes.html">Minhas redes</a>
+
+  </nav>
+  </header>
+
+  <!-- SEÇÃO SOBRE -->
+  <section class="about-section">
+
+    <!-- Overlay escuro -->
+    <div class="overlay"></div>
+
+    <div class="container">
+
+      <!-- TEXTO -->
+      <div class="about-text">
+        <h1>Quem sou eu?</h1>
+
+        <p>
+          Eu sou a Roberta, estudante de psicologia do sétimo período,
+          e por aqui compartilho minha jornada, reflexões sobre a mente
+          e as pequenas coisas que fazem sentido pra mim.
+        </p>
+
+        <p>
+          Aprendendo, aos poucos, a transformar conhecimento em cuidado.
+        </p>
+
+        <p class="welcome">
+          Seja bem-vinda(o)
+        </p>
+      </div>
+
+      <!-- FOTO -->
+      <div class="carousel">
+
+        <!-- IMAGENS -->
+        <div class="slides">
+
+          <img src="images/perfil.jpg" class="slide active">
+          <img src="images/perfil2.jpeg" class="slide">
+          <img src="images/perfil3.jpeg" class="slide">
+
+        </div>
+
+        <!-- BOTÕES -->
+        <button class="prev">&#10094;</button>
+        <button class="next">&#10095;</button>
+
+      </div>
+
+    </div>
+  </section>
+  <script>
+
+const slides = document.querySelectorAll('.slide');
+
+const next = document.querySelector('.next');
+const prev = document.querySelector('.prev');
+
+let current = 0;
+
+/* MOSTRAR SLIDE */
+function showSlide(index){
+
+  slides.forEach(slide => {
+    slide.classList.remove('active');
+  });
+
+  slides[index].classList.add('active');
+}
+
+/* PRÓXIMA */
+function nextSlide(){
+
+  current++;
+
+  if(current >= slides.length){
+    current = 0;
+  }
+
+  showSlide(current);
+}
+
+/* ANTERIOR */
+function prevSlide(){
+
+  current--;
+
+  if(current < 0){
+    current = slides.length - 1;
+  }
+
+  showSlide(current);
+}
+
+/* BOTÕES */
+next.addEventListener('click', nextSlide);
+prev.addEventListener('click', prevSlide);
+
+/* AUTO PLAY */
+setInterval(nextSlide, 4000);
+
+</script>
+<footer class="copyright">
+
+    © 2026 Roberta • Todos os direitos reservados
+
+    </footer>
+</body>
+</html>

@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url("./images/robertabg.jpeg");
+  background-size: cover;
+  background-position: center;
+  color: #121761;
+}
+
+.navbar{
+  width: 100%;
+  padding: 18px 40px;
+
+  background: rgba(4, 29, 46, 0.95);
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+
+  border-radius: 0 0 25px 25px;
+
+  display: flex;
+  justify-content: center;
+}
+
+.navbar nav{
+  width: 100%;
+  max-width: 1300px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar a{
+  color: white;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 400;
+  transition: 0.3s;
+text-align: center;
+}
+
+.navbar a:hover{
+  opacity: 0.8;
+}
+
+.profile-mini img{
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.35);
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  width: 300px;
+  max-width: 80%;
+  border-radius: 10px;
+  border: 0px solid #5f5f5f;
+  backdrop-filter: blur(14px);
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  transition: 0.3s;
+}
+
+.profile {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgb(172, 209, 247);
+}
+
+h1 {
+  color: #acd1f7;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: normal;
+  color: #acd1f7;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content:left;
+  text-decoration: none;
+  color: white;
+  background-color: #203a54;
+  padding: 5px 10px;
+  margin: 20px 0;
+  border-radius: 10px;
+  gap: 40px;
+}
+
+.link:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(32, 58, 84, 1) 0%,
+    rgb(172, 209, 247) 100%
+  );
+  transition: background-color 0.5s;
+  color: #203a54;
+}
+
+.sobremim {
+    font-size: 16px;
+  font-weight: lighter;
+  color: #ffffff;
+  text-decoration: none;
+}
+
